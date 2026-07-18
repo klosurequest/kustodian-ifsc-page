@@ -1,0 +1,13 @@
+{
+  "_README": "TEST / DEMO FILE. Edit this to simulate a change in IFSC data (e.g. a bank merger) BEFORE the official Razorpay dataset catches up. Any IFSC listed here as invalid is force-flagged, so every saved user holding it gets flagged on the next scan. Use this to demo auto-flagging: add a code or prefix below, re-run the scan, and watch the affected users light up.",
+  "invalidPrefixes": [],
+  "invalidCodes": [],
+  "_examples": {
+    "invalidPrefixes": [
+      "KKBK"
+    ],
+    "invalidCodes": [
+      "HDFC0000001"
+    ]
+  }
+}
